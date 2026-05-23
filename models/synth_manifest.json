@@ -1,0 +1,17 @@
+{
+  "artifact_name": "gen17-synth6-pre-6-penalty-boost",
+  "artifact_dir": "models",
+  "pre_artifact_name": "gen17-preprod-stage2-hl-cal-mild-sharp",
+  "pre_artifact_dir": "models/pre_artifact",
+  "penalty_artifact_name": "gen17-math-1-pf",
+  "penalty_artifact_dir": "models/penalty_artifact",
+  "boost_artifact_name": "gen17-math-boost-1-pf",
+  "boost_artifact_dir": "models/boost_artifact",
+  "penalty_weight": null,
+  "boost_weight": null,
+  "composition": {
+    "penalty_enabled": true,
+    "boost_enabled": true,
+    "pre_enabled": true
+  }
+}
